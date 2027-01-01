@@ -13,6 +13,16 @@ This is a mod developed by Ashstashp. This mod mixed [PronounDB](https://pronoun
 ## Installation
 To install, simply download the `.jar` file and insert it into the `mods` folder!
 
+## Commands
+This mod include it's own set of custom, client side commands to help users get the best experience possible!
+All commands are under the `/pronouns` prefix. Below are the commands and their descriptions.
+
+- `set <user> <pronouns>`: This command sets a users pronouns and saves it to the device local storage. This way, not everyone needs a PronounDB account to have their pronouns to show!
+- `remove <user>`: This command removes a user from the local storage.
+- `refresh`: This command refreshes PronounDB (if enabled) and local storage pronouns.
+- `showMessages <true/false>`: This command can choose whether chat messages appear when joining a server, or when a user joins a server you're in! This also affects the `refresh` command output.
+- `sendRequests <true/false>`: This command toggles whether the mod utilizes PronounDB.
+
 ## Privacy
 > [!IMPORTANT]
 > This mod sends the UUIDs of players on any server you join, including your own, to the PronounDB API to find any connected accounts’ pronouns.
