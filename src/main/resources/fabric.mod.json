@@ -3,15 +3,15 @@
 	"id": "pronouns",
 	"version": "${version}",
 	"name": "Pronouns",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "This mod connects to Pronoun DB, and locally stored data, to store user pronouns! This way, you have to ask WAY less often! :3",
 	"authors": [
-		"Me!"
+		"Ashstashp"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
 		"sources": "https://github.com/FabricMC/fabric-example-mod"
 	},
-	"license": "CC0-1.0",
+	"license": "MIT",
 	"icon": "assets/pronouns/icon.png",
 	"environment": "client",
 	"entrypoints": {
