@@ -81,7 +81,7 @@ public class PronounDataCache {
     private static void fetchBatch(List<UUID> uuids) {
         String query = "?platform=minecraft&ids=" + uuids.stream().map(UUID::toString).collect(Collectors.joining(","));
 
-        HttpRequest request = HttpRequest.newBuilder().uri(URI.create(apiUrl + query)).header("User-Agent", "Pronouns/1.0.0 (https://github.com/ashstashp/pronouns)").GET().build();
+        HttpRequest request = HttpRequest.newBuilder().uri(URI.create(apiUrl + query)).header("User-Agent", "Pronouns/1.0.1 (https://github.com/ashstashp/pronouns)").GET().build();
 
         client.sendAsync(request, HttpResponse.BodyHandlers.ofString())
                 .thenApply(response -> {

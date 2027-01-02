@@ -16,7 +16,7 @@ public class CachedSettings {
             "chat", true,
             "requests", true
     ));
-    private static final Path path = FabricLoader.getInstance().getConfigDir().resolve("settings.json");
+    private static final Path path = FabricLoader.getInstance().getConfigDir().resolve("pronouns_settings.json");
 
     public static void load() throws IOException {
         if (!Files.exists(path)) {
